@@ -1,0 +1,1 @@
+Prevents Enderman from picking up blocks
