@@ -1,6 +1,5 @@
 Welcome to the VanillaTweaks wiki!
 
-Modules
-* module list
+### [List of modules](/MC-Machinations/VanillaTweaks/wiki/Modules)
 
 Configuration
