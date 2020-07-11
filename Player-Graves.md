@@ -1,0 +1,1 @@
+When a player dies, a grave is made at their location containing all their items/armor. When the player who died sneaks over the grave, all his items are put back into the original slots.
