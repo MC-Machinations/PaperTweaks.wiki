@@ -1,8 +1,8 @@
-## Main
+### Main
 * [Home](/MC-Machinations/VanillaTweaks/wiki/Home)
 * [Configuration](/MC-Machinations/VanillaTweaks/wiki/Configuration)
-## [Modules](/MC-Machinations/VanillaTweaks/wiki/Modules)
-### Mobs
+### [Modules](/MC-Machinations/VanillaTweaks/wiki/Modules)
+#### Mobs
 * [Anti Creeper Grief](/MC-Machinations/VanillaTweaks/wiki/Anti-Creeper-Grief)
 * [Anti Enderman Grief](/MC-Machinations/VanillaTweaks/wiki/Anti-Enderman-Grief)
 * [Anti Ghast Grief](/MC-Machinations/VanillaTweaks/wiki/Anti-Ghast-Grief)
@@ -13,12 +13,12 @@
 * [Silence Mobs](/MC-Machinations/VanillaTweaks/wiki/Silence-Mobs)
 * [Count Mob Deaths](/MC-Machinations/VanillaTweaks/wiki/Count-Mob-Deaths)
 
-### Item Tools
+#### Item Tools
 * [Redstone Rotation Wrench](/MC-Machinations/VanillaTweaks/wiki/Redstone-Rotation-Wrench)
 * [Terracotta Rotation Wrench](/MC-Machinations/VanillaTweaks/wiki/Terracotta-Rotation-Wrench)
 * [Durability Ping](/MC-Machinations/VanillaTweaks/wiki/Durability-Ping)
 
-### Utilities
+#### Utilities
 * [AFK Display](/MC-Machinations/VanillaTweaks/wiki/AFK-Display)
 * [Sethome](/MC-Machinations/VanillaTweaks/wiki/Sethome)
 * [Multiplayer Sleep](/MC-Machinations/VanillaTweaks/wiki/Multiplayer-Sleep)
