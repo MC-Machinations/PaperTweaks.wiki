@@ -1,7 +1,7 @@
 ## Main
 * [Home](/MC-Machinations/VanillaTweaks/wiki/Home)
 * [Configuration](/MC-Machinations/VanillaTweaks/wiki/Configuration)
-## Modules
+## [Modules](/MC-Machinations/VanillaTweaks/wiki/Modules)
 ### Mobs
 * [Anti Creeper Grief](/MC-Machinations/VanillaTweaks/wiki/Anti-Creeper-Grief)
 * [Anti Enderman Grief](/MC-Machinations/VanillaTweaks/wiki/Anti-Enderman-Grief)
