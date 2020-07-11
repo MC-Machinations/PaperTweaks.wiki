@@ -1,15 +1,15 @@
 A list of all currently supported VanillaTweak datapacks
 
 ## Mobs
-* Anti Creeper Grief
-* Anti Enderman Grief
-* Anti Ghast Grief
-* Double Shulker Shells
-* Dragon Drops
-* Larger Phantoms
-* More Mob Heads
-* Silence Mobs
-* Count Mob Deaths
+* [Anti Creeper Grief](/MC-Machinations/VanillaTweaks/wiki/Anti-Creeper-Grief)
+* [Anti Enderman Grief](/MC-Machinations/VanillaTweaks/wiki/Anti-Enderman-Grief)
+* [Anti Ghast Grief](/MC-Machinations/VanillaTweaks/wiki/Anti-Ghast-Grief)
+* [Double Shulker Shells](/MC-Machinations/VanillaTweaks/wiki/Double-Shulker-Shells)
+* [Dragon Drops](/MC-Machinations/VanillaTweaks/wiki/Dragon-Drops)
+* [Larger Phantoms](/MC-Machinations/VanillaTweaks/wiki/Larger-Phantoms)
+* [More Mob Heads](/MC-Machinations/VanillaTweaks/wiki/More-Mob-Heads)
+* [Silence Mobs](/MC-Machinations/VanillaTweaks/wiki/Silence-Mobs)
+* [Count Mob Deaths](/MC-Machinations/VanillaTweaks/wiki/Count-Mob-Deaths)
 
 ## Item Tools
 * Redstone Rotation Wrench
