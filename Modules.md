@@ -12,20 +12,20 @@ A list of all currently supported VanillaTweak datapacks
 * [Count Mob Deaths](/MC-Machinations/VanillaTweaks/wiki/Count-Mob-Deaths)
 
 ## Item Tools
-* Redstone Rotation Wrench
-* Terracotta Rotation Wrench
-* Durability Ping
+* [Redstone Rotation Wrench](/MC-Machinations/VanillaTweaks/wiki/Redstone-Rotation-Wrench)
+* [Terracotta Rotation Wrench](/MC-Machinations/VanillaTweaks/wiki/Terracotta-Rotation-Wrench)
+* [Durability Ping](/MC-Machinations/VanillaTweaks/wiki/Durability-Ping)
 
 ## Utilities
-* AFK Display
-* Sethome
-* Multiplayer Sleep
-* Player Graves
-* Thunder Shrine
-* Track Raw Statistics
-* Nether Portal Coords
-* Coordinates HUD
-* Spawning Spheres
-* Player Head Drops
-* Spectator Night Vision
-* Spectator Conduit Power
+* [AFK Display](/MC-Machinations/VanillaTweaks/wiki/AFK-Display)
+* [Sethome](/MC-Machinations/VanillaTweaks/wiki/Sethome)
+* [Multiplayer Sleep](/MC-Machinations/VanillaTweaks/wiki/Multiplayer-Sleep)
+* [Player Graves](/MC-Machinations/VanillaTweaks/wiki/Player-Graves)
+* [Thunder Shrine](/MC-Machinations/VanillaTweaks/wiki/Thunder-Shrine)
+* [Track Raw Statistics](/MC-Machinations/VanillaTweaks/wiki/Track-Raw-Statistics)
+* [Nether Portal Coords](/MC-Machinations/VanillaTweaks/wiki/Nether-Portal-Coords)
+* [Coordinates HUD](/MC-Machinations/VanillaTweaks/wiki/Coordinates-HUD)
+* [Spawning Spheres](/MC-Machinations/VanillaTweaks/wiki/Spawning-Spheres)
+* [Player Head Drops](/MC-Machinations/VanillaTweaks/wiki/Player-Head-Drops)
+* [Spectator Night Vision](/MC-Machinations/VanillaTweaks/wiki/Spectator-Night-Vision)
+* [Spectator Conduit Power](/MC-Machinations/VanillaTweaks/wiki/Spectator-Conduit-Power)
