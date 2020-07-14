@@ -22,6 +22,7 @@ A list of all currently supported VanillaTweak datapacks
 * [Sethome](/MC-Machinations/VanillaTweaks/wiki/Sethome)
 * [Multiplayer Sleep](/MC-Machinations/VanillaTweaks/wiki/Multiplayer-Sleep)
 * [Player Graves](/MC-Machinations/VanillaTweaks/wiki/Player-Graves)
+* [Tag](/MC-Machinations/VanillaTweaks/wiki/Tag)
 * [Thunder Shrine](/MC-Machinations/VanillaTweaks/wiki/Thunder-Shrine)
 * [Track Raw Statistics](/MC-Machinations/VanillaTweaks/wiki/Track-Raw-Statistics)
 * [Nether Portal Coords](/MC-Machinations/VanillaTweaks/wiki/Nether-Portal-Coords)
