@@ -1,0 +1,11 @@
+Adds the Hermitcraft tag game directly into your world!
+
+### Commands
+/tag givetag [Player] - `Sets you as "it" or if specified, the player`  
+/tag reset <Player> `Resets the "it" status for the specified player`
+
+### Configuration
+```yaml
+# True to show messages in chat when a new person becomes it.
+show-messages: true
+```
