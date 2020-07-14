@@ -31,3 +31,9 @@
 * [Player Head Drops](/MC-Machinations/VanillaTweaks/wiki/Player-Head-Drops)
 * [Spectator Night Vision](/MC-Machinations/VanillaTweaks/wiki/Spectator-Night-Vision)
 * [Spectator Conduit Power](/MC-Machinations/VanillaTweaks/wiki/Spectator-Conduit-Power)
+
+### Villagers
+* [Villager Death Messages](/MC-Machinations/VanillaTweaks/wiki/Villager-Death-Messages)
+* [Villager Workstation Highlights](/MC-Machinations/VanillaTweaks/wiki/Villager-Workstation-Highlights)
+* [Wandering Trades](/MC-Machinations/VanillaTweaks/wiki/Wandering-Trades)
+* [Pillager Tools](/MC-Machinations/VanillaTweaks/wiki/Pillager-Tools)
