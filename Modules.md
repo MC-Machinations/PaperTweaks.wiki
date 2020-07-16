@@ -37,3 +37,6 @@ A list of all currently supported VanillaTweak datapacks
 * [Villager Workstation Highlights](/MC-Machinations/VanillaTweaks/wiki/Villager-Workstation-Highlights)
 * [Wandering Trades](/MC-Machinations/VanillaTweaks/wiki/Wandering-Trades)
 * [Pillager Tools](/MC-Machinations/VanillaTweaks/wiki/Pillager-Tools)
+
+## Other
+* [Persistent Heads](/MC-Machinations/VanillaTweaks/wiki/Persistent-Heads)
