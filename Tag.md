@@ -8,4 +8,6 @@ Adds the Hermitcraft tag game directly into your world!
 ```yaml
 # True to show messages in chat when a new person becomes it.
 show-messages: true
+# Plays a sound for the player who hasn't yet picked up their tag.
+play-sound: true
 ```
