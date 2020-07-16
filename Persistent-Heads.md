@@ -1,0 +1,1 @@
+Player heads retain their names and lore when placing/breaking them.
