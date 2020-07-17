@@ -10,4 +10,6 @@ Adds the Hermitcraft tag game directly into your world!
 show-messages: true
 # Plays a sound for the player who hasn't yet picked up their tag.
 play-sound: true
+# Time the player has to wait after being tagged to tag someone else.
+tag-cooldown-in-seconds: 0
 ```
