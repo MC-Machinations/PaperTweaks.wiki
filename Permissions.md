@@ -33,7 +33,7 @@
 | vanillatweaks.thundershrine.create | Create a Thunder Shrine | ALL |
 | vanillatweaks.thundershrine.remove | Removes a Thunder Shrine | ALL |
 | vanillatweaks.thundershrine.help | Thunder Shrine help command | ALL |
-| vanillatweaks.trackrawstats.toggle | Toggles the scoreboard for Track Raw Stats | ALL |
+| vanillatweaks.trackrawstats.clear | Removes the specified scorboard from screen | ALL |
 | vanillatweaks.trackrawstats.show | Shows a specific stat to that player | ALL |
 | vanillatweaks.trackrawstats.help | TRS help command | ALL |
 | vanillatweaks.villagerdeathmessages.death | Get a message when a villager dies | ALL |
