@@ -31,6 +31,7 @@
 * [Coordinates HUD](/MC-Machinations/VanillaTweaks/wiki/Coordinates-HUD)
 * [Spawning Spheres](/MC-Machinations/VanillaTweaks/wiki/Spawning-Spheres)
 * [Player Head Drops](/MC-Machinations/VanillaTweaks/wiki/Player-Head-Drops)
+* [Persistent Head Data](/MC-Machinations/VanillaTweaks/wiki/Persistent-Head-Data)
 * [Spectator Night Vision](/MC-Machinations/VanillaTweaks/wiki/Spectator-Night-Vision)
 * [Spectator Conduit Power](/MC-Machinations/VanillaTweaks/wiki/Spectator-Conduit-Power)
 
