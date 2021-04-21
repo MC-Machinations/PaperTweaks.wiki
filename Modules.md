@@ -39,5 +39,8 @@ A list of all currently supported VanillaTweak datapacks
 * [Wandering Trades](/MC-Machinations/VanillaTweaks/wiki/Wandering-Trades)
 * [Pillager Tools](/MC-Machinations/VanillaTweaks/wiki/Pillager-Tools)
 
+## Experimental
+* [Confetti Creepers](/MC-Machinations/VanillaTweaks/wiki/Confetti-Creepers)
+
 ## Other
 * [Persistent Heads](/MC-Machinations/VanillaTweaks/wiki/Persistent-Heads)
