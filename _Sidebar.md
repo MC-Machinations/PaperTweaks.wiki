@@ -43,6 +43,7 @@
 
 ### Experimental
 * [Confetti Creepers](/MC-Machinations/VanillaTweaks/wiki/Confetti-Creepers)
+* [XP Management](/MC-Machinations/VanillaTweaks/wiki/XP-Mangement)
 
 ### Other
 * [Persistent Heads](/MC-Machinations/VanillaTweaks/wiki/Persistent-Heads)
