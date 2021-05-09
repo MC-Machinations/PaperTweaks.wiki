@@ -1,0 +1,2 @@
+Fill a empty glass bottle with experience by right clicking an enchanting table with the empty bottle in your main hand.  
+You can extract the full amount of experience from the bottle by smelting it in a furnace.
