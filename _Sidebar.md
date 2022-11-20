@@ -1,3 +1,4 @@
+# [NEW WIKI](https://papertweaks.machinemaker.me)
 ## Main
 * [Home](/MC-Machinations/VanillaTweaks/wiki/Home)
 * [Configuration](/MC-Machinations/VanillaTweaks/wiki/Configuration)
